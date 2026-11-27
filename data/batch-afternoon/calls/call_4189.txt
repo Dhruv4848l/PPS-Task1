@@ -1,0 +1,26 @@
+call_id: 4189
+lead_id: KCL-2214
+date_time: 2026-11-07 18:22
+caller: Asha (Kestrel voice agent)
+---
+Asha: Namaste, Asha here, Kestrel Code Labs. Aapne website pe form bhara tha?
+Meera: Haan ji. Mera khud ka Pine script hai, alerts theek se kaam nahi kar rahe.
+Asha: Kya ho raha hai?
+Meera: Exactly nahi pata. Baad mein detail mein bataungi.
+Asha: Budget kitna hai?
+Meera: Pata nahi, aap batao kitna lagega.
+Asha: Kab tak chahiye?
+Meera: Koi deadline nahi.
+Asha: Team kab call kare?
+Meera: Kal shaam ko call kar lena.
+
+=== VOICE AGENT AUTO NOTES ===
+caller_intent: fix existing script
+work_type_guess: Fix or change
+rules_heard: alerts problem in own Pine script
+budget_inr: unknown
+deadline: none
+callback_requested: 2026-11-08 18:00
+lead_quality: Warm
+stt_confidence: 0.84
+=== END NOTES ===

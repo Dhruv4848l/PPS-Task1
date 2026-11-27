@@ -1,0 +1,14 @@
+call_id: 6584
+lead_id: KCL-2214
+date_time: 2026-11-17 16:33
+caller: Nikhil (developer)
+---
+Hello, Nikhil bol raha hoon. Script dekh liya maine.
+Haan, kya problem hai?
+Alert har price update par chal raha hai, isliye close se pehle aa jaata hai.
+To fix kya hoga?
+Alert sirf candle close hone par chalega. Baaki logic same rahega.
+Ek aur cheez, alert message mein price bhi dikhna chahiye.
+Woh bhi kar denge.
+Karan kal call karke price batayega.
+Okay.

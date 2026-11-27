@@ -1,0 +1,11 @@
+call_id: 8716
+lead_id: KCL-2212
+date_time: 2026-11-05 11:07
+caller: Karan (sales)
+---
+Karan: Kavya ji, Karan. Strategy with backtest ke liye price 11,000 hai.
+Kavya: 10,000 kar do, main abhi advance bhej deti hoon.
+Karan: Theek hai, 10,000 final. Advance 50% = 5,000. Baaki 5,000 source code se pehle.
+Kavya: 5,000 bhej diya hai.
+Karan: Aa gaya, thank you. Delivery 18 November tak. 13 November ko afternoon mein Nikhil first version dikhayega.
+Kavya: Theek hai.

@@ -1,0 +1,15 @@
+call_id: 8155
+lead_id: KCL-2215
+date_time: 2026-10-29 11:06
+caller: Nikhil (developer)
+---
+Nikhil: Hi Vikram, Nikhil, the developer. Let us confirm the rules once.
+Vikram: Sure.
+Nikhil: EMA 10 and EMA 30 on close. Buy when EMA 10 crosses above EMA 30 with RSI 14 above 60. Sell when EMA 10 crosses below EMA 30 with RSI below 40. Right?
+Vikram: Right. RSI 14 is okay.
+Nikhil: Signals only on candle close, so no repaint. Alerts also on candle close.
+Vikram: Yes, exactly.
+Nikhil: BUY label green below the candle, SELL label red above the candle. I will keep EMA lengths and RSI levels as inputs you can change.
+Vikram: Perfect.
+Nikhil: Delivery on 5 November. Karan will call you that evening.
+Vikram: Okay.

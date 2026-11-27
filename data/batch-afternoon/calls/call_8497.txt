@@ -1,0 +1,10 @@
+call_id: 8497
+lead_id: KCL-2215
+date_time: 2026-10-28 12:04
+caller: Karan (sales)
+---
+Karan: Vikram ji, Karan. We got 6,500 rupees, full payment. Thank you.
+Vikram: Good. What next?
+Karan: Nikhil, our developer, will call to confirm the rules. Is Thursday morning okay?
+Vikram: Thursday morning is fine.
+Karan: Done.

@@ -1,0 +1,26 @@
+call_id: 8316
+lead_id: KCL-2216
+date_time: 2026-10-28 10:47
+caller: Asha (Kestrel voice agent)
+---
+Asha: Hello, Asha here from Kestrel Code Labs. Aapko kaunsa tool chahiye?
+Faisal: Mujhe ek scalping tool chahiye jo 150 stocks mein breakout wale stocks dikhaye.
+Asha: Breakout ka rule bataiye.
+Faisal: Stock 52 week high ke upar close ho aur volume 50 din ke average ka dedh guna ho.
+Asha: Budget?
+Faisal: 7,500 tak de sakta hoon.
+Asha: Kab tak chahiye?
+Faisal: Do hafte ke andar.
+Asha: Hamari team kab call kare?
+Faisal: Aaj shaam ko hi kar lo.
+
+=== VOICE AGENT AUTO NOTES ===
+caller_intent: trading tool
+work_type_guess: Indicator (scalping)
+rules_heard: breakout above 52 week high, volume 1.5x 50 day average, 150 stocks
+budget_inr: up to 7,500
+deadline: 2 weeks
+callback_requested: this evening
+lead_quality: Hot
+stt_confidence: 0.62
+=== END NOTES ===

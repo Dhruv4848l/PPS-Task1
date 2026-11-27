@@ -1,0 +1,9 @@
+call_id: 9010
+lead_id: KCL-2216
+date_time: 2026-11-04 11:05
+caller: Karan (sales)
+---
+Karan: Faisal bhai, aapki list aa gayi, 150 symbols ki CSV. Kaam chalu hai.
+Faisal: Good.
+Karan: Monday 9 ko afternoon mein Nikhil delivery ke liye call karega.
+Faisal: Okay.

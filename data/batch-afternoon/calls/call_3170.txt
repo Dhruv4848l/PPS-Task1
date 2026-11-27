@@ -1,0 +1,10 @@
+call_id: 3170
+lead_id: KCL-2211
+date_time: 2026-10-30 11:04
+caller: Karan (sales)
+---
+Karan: Lucky ji, Karan here. Pehle hi bata doon, hum profit ya accuracy ki guarantee nahi dete aur tips bhi nahi dete.
+Lucky: To phir kya fayda?
+Karan: Hum aapke trading rules ka code banate hain. Minimum kaam 1,500 ka hota hai.
+Lucky: 800 se upar nahi. Chhodo.
+Karan: Okay, thank you.

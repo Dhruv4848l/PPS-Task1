@@ -1,0 +1,31 @@
+call_id: 6903
+lead_id: KCL-2215
+date_time: 2026-10-26 11:32
+caller: Asha (Kestrel voice agent)
+---
+Asha: Hello, this is Asha, the voice assistant of Kestrel Code Labs. You filled our form on Instagram. Is this a good time to talk?
+Vikram: Yes, go ahead.
+Asha: What would you like us to build?
+Vikram: An indicator for TradingView. EMA 10 and EMA 30 cross, plus an RSI filter.
+Asha: How should the RSI filter work?
+Vikram: Buy signal only if RSI is above 60. Sell signal only if RSI is below 40.
+Asha: Which timeframe and which symbols?
+Vikram: 30-minute chart, Nifty and FinNifty. Alerts on mobile also.
+Asha: What budget do you have in mind?
+Vikram: Around 6,500.
+Asha: By when do you need it?
+Vikram: Within 10 days, maximum.
+Asha: Our sales team will call you. When is good?
+Vikram: Kal afternoon.
+Asha: Thank you, Vikram ji.
+
+=== VOICE AGENT AUTO NOTES ===
+caller_intent: custom indicator
+work_type_guess: Indicator
+rules_heard: EMA 10/30 cross, RSI filter 60/40, 30-minute, Nifty and FinNifty, alerts
+budget_inr: 6,500
+deadline: 10 days
+callback_requested: tomorrow afternoon
+lead_quality: Hot
+stt_confidence: 0.91
+=== END NOTES ===

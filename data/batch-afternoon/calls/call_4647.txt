@@ -1,0 +1,9 @@
+call_id: 4647
+lead_id: KCL-2212
+date_time: 2026-11-02 18:06
+caller: Karan (sales)
+---
+Karan: Kavya ji, Karan bol raha hoon. Kya decide kiya?
+Kavya: 5,500 mein theek hai. Par payment se pehle developer se baat karni hai.
+Karan: Zaroor. Nikhil Wednesday afternoon call karega.
+Kavya: Theek hai.

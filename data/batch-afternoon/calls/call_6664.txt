@@ -1,0 +1,9 @@
+call_id: 6664
+lead_id: KCL-2215
+date_time: 2026-11-06 11:04
+caller: Nikhil (developer)
+---
+Nikhil: Hi Vikram, Nikhil. About the SELL label colour: purple, correct?
+Vikram: Yes, purple. Nothing else changes.
+Nikhil: Okay. This is revision 1 of the 2 free ones. You will get the updated version aaj shaam tak.
+Vikram: Thank you.

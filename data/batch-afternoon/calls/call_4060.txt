@@ -1,0 +1,10 @@
+call_id: 4060
+lead_id: KCL-2214
+date_time: 2026-11-17 11:06
+caller: Karan (sales)
+---
+Karan: Meera ji, Karan here. Abhi baat kar sakte hain?
+Meera: Haan. Alert aa jaata hai, phir candle close hone tak signal gayab ho jaata hai.
+Karan: Okay. Aapka khud ka script hai, to yeh fix wala kaam hai. Developer code dekh lega.
+Meera: Theek hai.
+Karan: Nikhil aaj 4:30 baje call karega.

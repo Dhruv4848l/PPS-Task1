@@ -1,0 +1,13 @@
+call_id: 7069
+lead_id: KCL-2215
+date_time: 2026-11-05 18:05
+caller: Karan (sales)
+---
+Karan: Vikram ji, the script is now on your TradingView account. Did you check it?
+Vikram: Yes, I checked on Nifty. Signals come only after the candle closes. Good work.
+Karan: Great. Any change you want?
+Vikram: One small thing. The red SELL label is not visible on my dark theme. Please make it purple.
+Karan: Sure. This is free revision 1. You have two free revisions up to 12 November.
+Vikram: Okay good.
+Karan: Nikhil will call kal subah to confirm.
+Vikram: Fine.

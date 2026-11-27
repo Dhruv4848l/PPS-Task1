@@ -1,0 +1,26 @@
+call_id: 8403
+lead_id: KCL-2212
+date_time: 2026-10-27 16:12
+caller: Asha (Kestrel voice agent)
+---
+Asha: Namaste, Asha bol rahi hoon, Kestrel Code Labs se. Aapne indicator ke baare mein poocha tha?
+Kavya: Haan ji. Supertrend plus VWAP indicator chahiye, Nifty ke 3 minute chart ke liye.
+Asha: Buy aur sell ka rule kya hoga?
+Kavya: Supertrend 7, 2 green ho aur price VWAP se upar, to buy. Supertrend red ho aur price VWAP se neeche, to sell.
+Asha: Budget kitna socha hai?
+Kavya: Maximum 5,500.
+Asha: Kab tak chahiye aapko?
+Kavya: Jaldi nahi hai, aaram se.
+Asha: Hamari sales team kab call kare?
+Kavya: Thursday ko kar lena.
+
+=== VOICE AGENT AUTO NOTES ===
+caller_intent: indicator
+work_type_guess: Indicator
+rules_heard: Supertrend 7, 2 + VWAP, Nifty 3 minute
+budget_inr: up to 5,500
+deadline: none
+callback_requested: Thursday
+lead_quality: Warm
+stt_confidence: 0.88
+=== END NOTES ===

@@ -1,0 +1,24 @@
+call_id: 7132
+lead_id: KCL-2211
+date_time: 2026-10-29 13:02
+caller: Asha (Kestrel voice agent)
+---
+Asha: Namaste, Asha bol rahi hoon Kestrel Code Labs se. Bataiye kya chahiye?
+Lucky: Ek sure-shot indicator chahiye, 95% accuracy wala. Profit guaranteed hona chahiye.
+Asha: Aur kuch chahiye?
+Lucky: Aur daily tips bhi do Telegram pe, kaunsa stock khareedna hai.
+Asha: Aapka budget?
+Lucky: 800 rupaye max.
+Asha: Team kab call kare?
+Lucky: Kal kar lena.
+
+=== VOICE AGENT AUTO NOTES ===
+caller_intent: indicator
+work_type_guess: Indicator
+rules_heard: high accuracy indicator (95%), daily tips
+budget_inr: 800
+deadline: none
+callback_requested: tomorrow
+lead_quality: Hot
+stt_confidence: 0.90
+=== END NOTES ===

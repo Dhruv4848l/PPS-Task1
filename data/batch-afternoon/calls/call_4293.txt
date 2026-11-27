@@ -1,0 +1,12 @@
+call_id: 4293
+lead_id: KCL-2213
+date_time: 2026-11-05 15:03
+caller: Nikhil (developer)
+---
+Nikhil: Hi Rahul, Nikhil here. Your .mq4 code: buy when MA 10 crosses above MA 40 and RSI 14 is above 50, GBPUSD H4. Stop loss 40 pips, take profit 80 pips, plus a trailing stop.
+Rahul: Yes, correct.
+Nikhil: Should it be an indicator, or a strategy with backtest?
+Rahul: Strategy. I want to see the backtest.
+Nikhil: Your EA uses 1% risk for lot size. In Pine I plan a fixed quantity input. Okay?
+Rahul: Let me think and tell you.
+Nikhil: Okay. Delivery on 13 November. Karan will call that evening.

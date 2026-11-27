@@ -1,0 +1,10 @@
+call_id: 5834
+lead_id: KCL-2213
+date_time: 2026-11-03 18:07
+caller: Karan (sales)
+---
+Karan: Hi Rahul, Karan here. Conversion from MT4 to Pine: 4,500. Scanner for 40 pairs: 8,500.
+Rahul: Together 13,000 is too much at the moment.
+Karan: We can do only the conversion first.
+Rahul: Okay, only the conversion for now. I will mail the .mq4 file.
+Karan: Fine. I will call on Wednesday at 11 am about the payment.

@@ -1,0 +1,14 @@
+call_id: 8015
+lead_id: KCL-2215
+date_time: 2026-10-27 15:08
+caller: Karan (sales)
+---
+Karan: Hi Vikram ji, this is Karan from Kestrel Code Labs, about the EMA 10/30 indicator you asked for.
+Vikram: Yes. What will it cost?
+Karan: For the indicator with alerts on Nifty and FinNifty, 30-minute: 6,500 rupees, with two free revisions.
+Vikram: Price is okay. My worry is repainting. My old indicator showed arrows and later they were gone.
+Karan: We make signals only on candle close, so an arrow once shown stays.
+Vikram: Okay. If that is sure, I am fine.
+Karan: We take 50% advance to start and the balance before source code delivery.
+Vikram: I will pay full, no issue. Kal 12 baje call karo, payment ho jayega.
+Karan: Okay, kal 12 baje.

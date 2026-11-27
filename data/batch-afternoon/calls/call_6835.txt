@@ -1,0 +1,26 @@
+call_id: 6835
+lead_id: KCL-2213
+date_time: 2026-11-02 12:02
+caller: Asha (Kestrel voice agent)
+---
+Asha: Hi, this is Asha from Kestrel Code Labs. You asked about converting a script?
+Rahul: Yes. My MT4 EA, I have the .mq4 source. I want the same in Pine Script.
+Asha: Okay. Anything else?
+Rahul: Also one scanner for 40 forex pairs, to see which pairs show the same signal.
+Asha: Your budget?
+Rahul: About 4,500 for the conversion. For the scanner, later.
+Asha: By when?
+Rahul: Conversion by next Friday.
+Asha: When should our sales team call you?
+Rahul: Tomorrow evening is fine.
+
+=== VOICE AGENT AUTO NOTES ===
+caller_intent: conversion
+work_type_guess: Conversion
+rules_heard: MT4 EA to Pine, has .mq4 file
+budget_inr: about 4,500
+deadline: next Friday
+callback_requested: tomorrow evening
+lead_quality: Hot
+stt_confidence: 0.93
+=== END NOTES ===

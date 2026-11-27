@@ -1,0 +1,8 @@
+call_id: 5664
+lead_id: KCL-2213
+date_time: 2026-11-04 11:04
+caller: Karan (sales)
+---
+Karan: Rahul, payment of 4,500 for the conversion is received. Thanks.
+Rahul: Good. Scanner ki baat December ke pehle hafte mein karte hain.
+Karan: Noted. Nikhil will call you tomorrow afternoon about the conversion.

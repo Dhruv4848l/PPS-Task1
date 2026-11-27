@@ -1,0 +1,12 @@
+call_id: 6808
+lead_id: KCL-2216
+date_time: 2026-10-30 15:04
+caller: Nikhil (developer)
+---
+Nikhil: Faisal bhai, Nikhil here. Screener rules: daily chart, close above the highest high of the last 52 weeks, and volume above 1.5 times the 50-day average volume. Sahi?
+Faisal: Right.
+Nikhil: Ek script mein 40 symbols tak hi chalte hain, to 150 stocks ke 4 groups banenge. Har group ki ek table hogi.
+Faisal: Chalega. Breakout hone par alert bhi chahiye.
+Nikhil: Ho jayega. Stocks ki list bhej do.
+Faisal: WhatsApp pe list bhejta hoon.
+Nikhil: Delivery 9 November ko. Karan Wednesday ko list ke liye call karega.

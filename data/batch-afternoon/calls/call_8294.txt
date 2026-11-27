@@ -1,0 +1,13 @@
+call_id: 8294
+lead_id: KCL-2216
+date_time: 2026-10-28 18:04
+caller: Karan (sales)
+---
+Karan: Faisal bhai, Karan, Kestrel Code Labs. Hamare notes mein scalping indicator likha hai, sahi hai?
+Faisal: Nahi, scalping nahi. Maine scanning tool bola tha. Screener chahiye jo 150 stocks scan kare.
+Karan: Okay. Daily chart, close 52 week high ke upar, volume 50 din ke average ka 1.5 guna. Yahi scan karna hai?
+Faisal: Haan, daily timeframe pe.
+Karan: Price 7,500 rahega.
+Faisal: Okay. Par TradingView pe 150 stocks ek saath scan honge? Suna hai limit hai.
+Karan: Haan limit hai, hum list ko groups mein baantenge. Developer samjha dega.
+Faisal: Theek. Kal 11 baje call karna, payment kar dunga.

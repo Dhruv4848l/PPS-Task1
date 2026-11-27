@@ -1,0 +1,10 @@
+call_id: 7068
+lead_id: KCL-2213
+date_time: 2026-11-13 18:04
+caller: Karan (sales)
+---
+Karan: Rahul, your Pine strategy is now on TradingView. All good?
+Rahul: Yes, the backtest is close to MT4. Fixed quantity is okay for me.
+Karan: Good. What about the scanner?
+Rahul: December ke pehle hafte mein call karna, tab scanner decide karunga.
+Karan: Sure, will do.

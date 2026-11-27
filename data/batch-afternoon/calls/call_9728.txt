@@ -1,0 +1,8 @@
+call_id: 9728
+lead_id: KCL-2216
+date_time: 2026-10-29 11:03
+caller: Karan (sales)
+---
+Karan: Faisal bhai, full payment 7,500 mil gaya. Thank you.
+Faisal: Badhiya. Developer kab call karega?
+Karan: Nikhil Friday afternoon call karega.

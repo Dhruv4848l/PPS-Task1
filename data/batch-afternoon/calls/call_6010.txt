@@ -1,0 +1,10 @@
+call_id: 6010
+lead_id: KCL-2212
+date_time: 2026-10-29 11:14
+caller: Karan (sales)
+---
+Karan: Kavya ji, Karan here, Kestrel Code Labs. Supertrend aur VWAP indicator ke liye price 7,000 hai.
+Kavya: 7,000 bahut zyada hai. Itna chhota indicator hai. 3,500 mein kar do.
+Karan: Ma'am, iske liye lowest 5,500 hai.
+Kavya: Sochna padega. Monday shaam ko call karna.
+Karan: Theek hai.

@@ -1,0 +1,13 @@
+call_id: 8436
+lead_id: KCL-2212
+date_time: 2026-11-04 15:05
+caller: Nikhil (developer)
+---
+Nikhil: Hello Kavya ji, Nikhil here. Supertrend 7, 2, VWAP, Nifty 3 minute. Rules ek baar confirm kar lete hain.
+Kavya: Haan. Ek aur baat, mujhe win rate aur drawdown dekhna hai. Stop loss 2 times ATR rakhna.
+Nikhil: Win rate aur drawdown ke liye backtest lagega. To yeh indicator nahi, strategy with backtest hogi. Price change hoga.
+Kavya: Okay, strategy banao. Aur 3:10 baje sab square off ho jana chahiye.
+Nikhil: Entry on Supertrend flip with VWAP filter, stop 2 x ATR 14, exit on opposite signal or 3:10 pm square-off. Theek?
+Kavya: Haan. Month end tak de dena.
+Nikhil: Karan kal call karke naya price batayega.
+Kavya: Okay.

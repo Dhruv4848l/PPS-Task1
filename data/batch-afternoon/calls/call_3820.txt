@@ -1,0 +1,10 @@
+call_id: 3820
+lead_id: KCL-2214
+date_time: 2026-11-18 12:17
+caller: Karan (sales)
+---
+Karan: Meera ji, Karan. Fix ke liye 2,500: alert sirf candle close par, aur message mein price.
+Meera: 2,500? Chhota sa kaam hai, zyada lag raha hai.
+Karan: Ma'am, fix 1,500 se 3,000 ke beech hota hai, aur isme do changes hain.
+Meera: Chalo theek hai, 2,500. Payment parso kar dungi.
+Karan: Okay, parso call karunga.

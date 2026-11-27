@@ -1,0 +1,8 @@
+call_id: 6666
+lead_id: KCL-2214
+date_time: 2026-11-09 18:08
+caller: Karan (sales)
+---
+Karan: Meera ji, Karan bol raha hoon. Aapke script ke alerts ke liye call kiya tha.
+Meera: Abhi bilkul time nahi hai. Agle hafte Monday ke baad call karna.
+Karan: Okay, theek hai.
