@@ -90,3 +90,15 @@ When the setup is done, reply "Setup done" and wait for my next message.
 
 - Steps 1-4 were already done in Prompt 3 (commit 3f90bc4); checked them again: .git, .gitignore, git user, `git check-ignore .env`. Nothing redone.
 - Added this message to agent-log/PROMPTS.md as Prompt 4 (step 5), committed as "Setup" (step 6). Commands: `date`, `git status`, `git commit -F .git/COMMIT_DRAFT.txt`.
+
+---
+
+## Prompt 5 (2026-11-27 16:54)
+
+```text
+AGENT-SETUP-PROMPT.md was overwritten by mistake before the Setup commit. Restore it exactly from the original pack at C:\Dhruv Maji\PPS Anantams\round2-afternoon\task1-call-handoff\AGENT-SETUP-PROMPT.md, check it is byte-identical with fc /b or git diff, and commit it.
+```
+
+- Found AGENT-SETUP-PROMPT.md was 2596 bytes (box text only, LF ending at the end missing); the original pack file is 3145 bytes with a 13-line header and the ```text fence. Copied the original over it with `cp`.
+- Checked: `fc.exe /b` "no differences encountered", `git diff --no-index` empty, same sha256 (e234e4be...). `diff -rq` of the whole original pack vs this folder: no other differences.
+- core.autocrlf=true (system git config) stores the file with LF inside git; `git checkout-index` on this machine gives back the exact original bytes. Committed (`git commit -F .git/COMMIT_DRAFT.txt`).

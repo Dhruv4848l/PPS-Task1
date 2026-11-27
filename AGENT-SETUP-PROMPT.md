@@ -1,3 +1,16 @@
+# Paste this into your coding agent first
+
+1. Open your coding agent inside this task's folder.
+2. Copy all the text in the box below.
+3. Paste it as your first message to the agent.
+
+- If git is not installed on your laptop, tell us before you start.
+- If your agent cannot run commands, run the git commands yourself.
+- If the agent asks for permission to run git, allow it.
+- If you start a new chat, or the agent stops logging, paste the box again.
+- Never paste an API key into the chat. Put it in `.env` yourself.
+
+```text
 Before we start the task, set up this folder. Do these steps now:
 
 1. If this folder has no .git folder of its own, run `git init` here, even if a parent folder is a git repository.
@@ -38,3 +51,4 @@ KEYS
 - Never put API keys or passwords in a file that git tracks. Read them from an environment variable or from `.env`.
 
 When the setup is done, reply "Setup done" and wait for my next message.
+```
