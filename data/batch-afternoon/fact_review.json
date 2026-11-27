@@ -1,0 +1,993 @@
+{
+  "7132": {
+    "transcript_sha256": "5ab41a7e2d214bdb60131599a30e6493b08d35d3df1ff6f11e2eb9fe8b762693",
+    "scope": "Indicator",
+    "reason": "The guaranteed profit and tips requests are exclusions, not jobs. Route the callback to the actual indicator enquiry.",
+    "replace": [
+      "job_scope",
+      "callback_requested"
+    ],
+    "facts": [
+      {
+        "kind": "job_scope",
+        "detail": "Trading indicator request",
+        "lines": [
+          2
+        ]
+      },
+      {
+        "kind": "out_of_scope_request",
+        "detail": "Guaranteed profits and trading tips requested",
+        "lines": [
+          2,
+          4
+        ]
+      },
+      {
+        "kind": "callback_requested",
+        "detail": "Kal",
+        "lines": [
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  "3170": {
+    "transcript_sha256": "640612e4f6f192ad219a0b3dc597f18a4e9952add4b0387850b3fdd7e2c65af9",
+    "scope": "Indicator",
+    "reason": "Lucky declines the same enquiry at his INR 800 ceiling; trading-code development in the live facts was not a separate job.",
+    "replace": [
+      "job_scope",
+      "budget",
+      "price_counteroffer"
+    ],
+    "facts": [
+      {
+        "kind": "objection",
+        "detail": "Budget is capped at INR 800 and the service does not guarantee results",
+        "lines": [
+          1,
+          3,
+          4
+        ]
+      }
+    ]
+  },
+  "8403": {
+    "transcript_sha256": "89ed47210d3373eb9a773e5618883f332f028f61dba9d9714b9dd2665fad9972",
+    "scope": "Indicator",
+    "reason": "Normalize the opening indicator development and its sales callback to the same job."
+  },
+  "6010": {
+    "transcript_sha256": "ebe2521d34eca90c9edf0e7d76069ac472dcde1ad956376b839e8db66e100e2f",
+    "scope": "Indicator",
+    "reason": "At the follow-up Karan gives the indicator quote and Kavya requests a later decision call.",
+    "replace": [
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Sales quotation call held",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "objection",
+        "detail": "Initial quote too expensive",
+        "lines": [
+          2
+        ]
+      },
+      {
+        "kind": "callback_requested",
+        "detail": "Monday shaam",
+        "lines": [
+          4
+        ]
+      }
+    ]
+  },
+  "4647": {
+    "transcript_sha256": "fc0450f17d26d1060243fadafb4c98a18f8b7d3e88ebc81a7d5ae1424ff87864",
+    "scope": "Indicator",
+    "reason": "General, payment and developer consultation labels refer to the same indicator agreement.",
+    "replace": [
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Sales decision call held",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "Nikhil Wednesday afternoon call karega",
+        "lines": [
+          3
+        ]
+      }
+    ]
+  },
+  "8436": {
+    "transcript_sha256": "bb4db9606439fd5616375acd2198d1a515e3eec54427e66c19b633e5cf15a25f",
+    "scope": "Strategy/backtest",
+    "reason": "Developer consultation fulfils the indicator callback. Kavya accepts a strategy replacing it; separate the packed rules, timeframe and symbols.",
+    "replace": [
+      "job_scope",
+      "deadline"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Developer consultation held on prior indicator request",
+        "lines": [
+          1
+        ],
+        "scope": "Indicator"
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / entry indicators: Supertrend (7, 2) with VWAP",
+        "lines": [
+          1,
+          5
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Timeframe: 3 min",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Symbols: Nifty",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / metrics: Show win rate and drawdown",
+        "lines": [
+          2,
+          3
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / exits: 2 x ATR(14) stop, opposite signal or 3:10 pm square-off",
+        "lines": [
+          5
+        ]
+      },
+      {
+        "kind": "deadline",
+        "detail": "Client requested delivery by month end",
+        "lines": [
+          6
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "Karan kal call karke naya price batayega",
+        "lines": [
+          7
+        ]
+      }
+    ]
+  },
+  "8716": {
+    "transcript_sha256": "42df0578a4c2e46fba504f148bf5da42bd6b3b435b538d9f2262eed833a1d2d1",
+    "scope": "Strategy/backtest",
+    "reason": "The first-version demo is a developer follow-up, while 18 November is the final delivery promise.",
+    "replace": [
+      "requirement"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "New strategy price given",
+        "lines": [
+          1,
+          3
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "13 November afternoon Nikhil first-version demo",
+        "lines": [
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "delivery_promised",
+        "detail": "First version review 13 November, delivery 18 November",
+        "lines": [
+          5,
+          6
+        ]
+      }
+    ]
+  },
+  "6835": {
+    "transcript_sha256": "1712bf03886ef5a397520e29ed52c1bb2be57f41fb9e07509b3f56af91fa5ae9",
+    "scope": "Conversion",
+    "reason": "The MT4 conversion is primary. The 40-pair scanner is a separate later enquiry.",
+    "aliases": {
+      "scanner": "Screener/scanner"
+    }
+  },
+  "5834": {
+    "transcript_sha256": "3471d481b736319e5428693b122c45abdff7f04ddebfff22c917e816b07d5a70",
+    "scope": "Conversion",
+    "reason": "The 4,500 acceptance applies to conversion only. The 8,500 scanner quote stays separate. This call fulfils the opening sales callback.",
+    "aliases": {
+      "40-pair scanner": "Screener/scanner"
+    },
+    "replace": [
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Conversion sales callback held",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "Karan Wednesday at 11 am about payment",
+        "lines": [
+          5
+        ]
+      }
+    ]
+  },
+  "5664": {
+    "transcript_sha256": "f8994e3c28e3102dd1ee51b123648a1659559a181da7dad4c1a461760329709a",
+    "scope": "Conversion",
+    "reason": "Receipt confirms the conversion payment. Scanner timing is a separate deferred discussion, not a conversion requirement.",
+    "replace": [
+      "job_scope",
+      "requirement",
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Conversion payment follow-up completed",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "callback_requested",
+        "detail": "December ke pehle hafte mein",
+        "lines": [
+          2
+        ],
+        "scope": "Screener/scanner"
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "Nikhil tomorrow afternoon",
+        "lines": [
+          3
+        ]
+      }
+    ]
+  },
+  "4293": {
+    "transcript_sha256": "58cad999c9e9f46f1bdec4dc50e683f3fb40e696ed338a187fdddff6cccc1668",
+    "scope": "Conversion",
+    "reason": "The strategy is the form of the MT4 conversion. Fixed quantity was still only proposed here; 7068 confirms it.",
+    "replace": [
+      "job_scope",
+      "scope_change",
+      "uncertainty",
+      "callback_scheduled",
+      "requirement"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Conversion technical discussion held",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / entry: MA 10 / MA 40 cross with RSI 14 > 50",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Timeframe: H4",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Symbols: GBPUSD",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / exits: SL 40 pips, TP 80 pips and a trailing stop",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Inputs / quantity: Fixed quantity proposed",
+        "lines": [
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / output: Pine strategy with backtest",
+        "lines": [
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "13 November evening Karan will call",
+        "lines": [
+          7
+        ]
+      }
+    ]
+  },
+  "7068": {
+    "transcript_sha256": "b4abc9361df32b7f591bbad5f2f88db9126542c2b7271e6215f2ff1a9d3ac06b",
+    "scope": "Conversion",
+    "reason": "Pine strategy deployment is the conversion delivery. The fixed quantity is accepted. The scanner callback is explicitly restated, so update the deferred scanner callback only.",
+    "replace": [
+      "job_scope",
+      "requirement",
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Conversion delivery checked with customer",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "delivered",
+        "detail": "Pine conversion delivered",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Inputs / quantity: Fixed quantity accepted, replacing 1% risk sizing",
+        "lines": [
+          2
+        ]
+      },
+      {
+        "kind": "callback_rescheduled",
+        "detail": "December ke pehle hafte mein call karna",
+        "lines": [
+          3,
+          4,
+          5
+        ],
+        "scope": "Screener/scanner"
+      }
+    ]
+  },
+  "4189": {
+    "transcript_sha256": "2fc03c0dba2485246363a79fe7e200e5902e6c1444063732940a7361d50ec56e",
+    "scope": "Fix or change to existing code",
+    "reason": "Existing script repair is the job. Meera says no deadline and does not know her budget.",
+    "replace": [
+      "deadline",
+      "uncertainty",
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_requested",
+        "detail": "Kal shaam",
+        "lines": [
+          9,
+          10
+        ]
+      }
+    ]
+  },
+  "6666": {
+    "transcript_sha256": "97fd33b634732cba7c04e6fc3aea66ed80a03ed805beec2a3000bc3fa0868430",
+    "scope": "Fix or change to existing code",
+    "reason": "Meera explicitly moves the existing sales callback.",
+    "replace": [
+      "callback_requested",
+      "requirement"
+    ],
+    "facts": [
+      {
+        "kind": "callback_rescheduled",
+        "detail": "Agle hafte Monday ke baad",
+        "lines": [
+          1,
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  "4060": {
+    "transcript_sha256": "9b2cd02ab0a26656f29d575449f2cef69ac5c09741d033ac6eae2d550f59e01b",
+    "scope": "Fix or change to existing code",
+    "reason": "Sales follow-up took place; the developer callback is today, not an undated time.",
+    "replace": [
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Sales discussion on alerts completed",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "Nikhil aaj 4:30 baje call karega",
+        "lines": [
+          5
+        ]
+      }
+    ]
+  },
+  "6584": {
+    "transcript_sha256": "6da03edb97bc2b0fda111b9a12ee1c2b9c5a8e2804e59b7f2e346b90135bffe6",
+    "scope": "Fix or change to existing code",
+    "reason": "The alert timing and message are requirements of one fix, not separate jobs. The unlabelled evidence stays verbatim.",
+    "replace": [
+      "job_scope",
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Developer reviewed the existing script",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / source: Client's own existing Pine script",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / unchanged logic: The rest of the logic stays unchanged",
+        "lines": [
+          5
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Alerts / timing: Run only on candle close",
+        "lines": [
+          5
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Alerts / message: Include price in the alert message",
+        "lines": [
+          6,
+          7
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "Karan kal call karke price batayega",
+        "lines": [
+          8
+        ]
+      }
+    ]
+  },
+  "3820": {
+    "transcript_sha256": "ed8c691ba93b52f90c3bfd375feb43f8bee4a176385046e230b7cf0356f11f20",
+    "scope": "Fix or change to existing code",
+    "reason": "Development refers to the same fix. The agreed price is not a receipt. Use the original relative callback wording once.",
+    "replace": [
+      "job_scope",
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Fix pricing call held",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "objection",
+        "detail": "Quote seems high for a small fix",
+        "lines": [
+          2
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "parso call karunga",
+        "lines": [
+          5
+        ]
+      }
+    ]
+  },
+  "6903": {
+    "transcript_sha256": "93246988dcb9d8d1aa15ce73cc3bc48ba01daa4d1d97d487c98c93dbeccc00f2",
+    "scope": "Indicator",
+    "reason": "Normalize indicator aliases and split the client’s 30-minute timeframe, symbols, alerts and RSI requirements.",
+    "replace": [
+      "requirement"
+    ],
+    "facts": [
+      {
+        "kind": "requirement",
+        "detail": "Timeframe: 30 min",
+        "lines": [
+          8
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Symbols: Nifty and FinNifty",
+        "lines": [
+          8
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Alerts: Mobile alerts",
+        "lines": [
+          8
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / RSI filter: Buy only with RSI above 60 and sell only below 40",
+        "lines": [
+          6
+        ]
+      }
+    ]
+  },
+  "8015": {
+    "transcript_sha256": "ae40c77292eb70a2d3b17574c0956a79638a00926e601ac61e89c04bb516f284",
+    "scope": "Indicator",
+    "reason": "Vikram accepts the 6,500 rupee quote and promises full payment. The live reply omitted the acceptance.",
+    "replace": [
+      "job_scope",
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Sales quotation follow-up held",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "agreed_price",
+        "detail": "Indicator quote accepted",
+        "lines": [
+          3,
+          4,
+          6
+        ],
+        "amount_inr": 6500
+      },
+      {
+        "kind": "callback_requested",
+        "detail": "Kal 12 baje call karo",
+        "lines": [
+          8,
+          9
+        ]
+      }
+    ]
+  },
+  "8497": {
+    "transcript_sha256": "0ccd6089851361f93a573231871642955f1cd8847522a4a7ed1918234ee91b33",
+    "scope": "Indicator",
+    "reason": "Staff confirm full payment and arrange developer rule confirmation for the same indicator.",
+    "replace": [
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Payment follow-up held",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "Nikhil Thursday morning",
+        "lines": [
+          3,
+          4,
+          5
+        ]
+      }
+    ]
+  },
+  "8155": {
+    "transcript_sha256": "c18b42e6310bbb02ecfd9525e6f7229d717edf1a3fcf2222bf797ca1b32a05c9",
+    "scope": "Indicator",
+    "reason": "Keep the indicator trading rules and label elements separate so the later SELL revision supersedes the correct field.",
+    "replace": [
+      "requirement",
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Developer rule confirmation held",
+        "lines": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / signals: EMA 10 / 30 on close, RSI 14, buy > 60 and sell < 40",
+        "lines": [
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Alerts / timing: Alerts on candle close",
+        "lines": [
+          5,
+          6
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / BUY label: BUY green below the candle",
+        "lines": [
+          7
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / SELL label: SELL red above the candle",
+        "lines": [
+          7
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Inputs / settings: EMA lengths and RSI levels",
+        "lines": [
+          7,
+          8
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "5 November evening Karan will call",
+        "lines": [
+          9
+        ]
+      }
+    ]
+  },
+  "7069": {
+    "transcript_sha256": "cb2331839e4d8a34d877da521eba205c60e747ed1173bef7879aabfadc0701f6",
+    "scope": "Indicator",
+    "reason": "TradingView script is the delivered indicator. A free revision is accepted, and a follow-up is scheduled to confirm it.",
+    "replace": [
+      "requirement",
+      "deadline",
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Delivery checked with customer",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "deadline",
+        "detail": "Two free revisions through 12 November",
+        "lines": [
+          5
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "Nikhil will call kal subah",
+        "lines": [
+          7,
+          8
+        ]
+      }
+    ]
+  },
+  "6664": {
+    "transcript_sha256": "d1ba4570da398aae43375f1e2dd2a9c6c6fdafe246c9a9e2ba8e4e705456fa2e",
+    "scope": "Indicator",
+    "reason": "Revision 1 is for the delivered indicator, and Nikhil confirms it is in progress. Evening delivery is a promise, not a callback.",
+    "replace": [
+      "revision_requested"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Developer confirms the purple SELL label",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / SELL label: SELL purple above the candle",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / revisions: Revision 1 of 2 free revisions used",
+        "lines": [
+          3
+        ]
+      },
+      {
+        "kind": "revision_started",
+        "detail": "First free revision in progress",
+        "lines": [
+          3
+        ]
+      }
+    ]
+  },
+  "8316": {
+    "transcript_sha256": "4db70fb419eca39da92c6888c5e8e55fad40bce035b193582fb1347527cd5f44",
+    "scope": "Screener/scanner",
+    "reason": "The opening call describes scanning 150 stocks for breakouts even though the customer says scalping tool.",
+    "replace": [
+      "job_scope"
+    ],
+    "facts": [
+      {
+        "kind": "job_scope",
+        "detail": "Breakout scanner for 150 stocks",
+        "lines": [
+          2
+        ]
+      }
+    ]
+  },
+  "8294": {
+    "transcript_sha256": "82328ad67a9ce8b2d8b02438d7402731e2b73336e21d32ab8600c9a04c1b7d9f",
+    "scope": "Screener/scanner",
+    "reason": "Faisal explicitly confirms screener scope and accepts the 7,500 price before arranging payment.",
+    "replace": [
+      "agreed_price",
+      "callback_scheduled",
+      "requirement"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Sales discovery follow-up held",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "agreed_price",
+        "detail": "Screener quote accepted",
+        "lines": [
+          5,
+          6,
+          8
+        ],
+        "amount_inr": 7500
+      },
+      {
+        "kind": "objection",
+        "detail": "TradingView capacity for 150 stocks",
+        "lines": [
+          6
+        ]
+      },
+      {
+        "kind": "callback_requested",
+        "detail": "Kal 11 baje call karna",
+        "lines": [
+          8
+        ]
+      }
+    ]
+  },
+  "9728": {
+    "transcript_sha256": "dc3828a2fe0c582453793e2207c7b82c64630b44b72c44a7f17a1d2932dc4ab9",
+    "scope": "Screener/scanner",
+    "reason": "The receipt and developer callback concern the same screener, not a scope-free payment.",
+    "replace": [
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Payment follow-up held",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "Nikhil Friday afternoon",
+        "lines": [
+          3
+        ]
+      }
+    ]
+  },
+  "6808": {
+    "transcript_sha256": "150164afed12d6e87cb45aaa5c8aa25e921e57d9629bc36e2e6ba9c6f0385841",
+    "scope": "Screener/scanner",
+    "reason": "Grouping is up to 40 per script, not four equal groups of 40. Stock-list coordination remains in the screener job.",
+    "replace": [
+      "requirement",
+      "callback_scheduled"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Developer discussed screener rules",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Timeframe: Daily chart",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / breakout: Close above the highest high of 52 weeks",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / volume: Volume > 1.5 x 50-day average",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Symbols: 150 stocks in 4 groups, 40 max per script",
+        "lines": [
+          3,
+          4
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / tables: One table per group",
+        "lines": [
+          3
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Alerts: Alert on breakout",
+        "lines": [
+          4,
+          5
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "Karan Wednesday ko list ke liye call karega",
+        "lines": [
+          7
+        ]
+      }
+    ]
+  },
+  "9010": {
+    "transcript_sha256": "956e5eb7542244285b3e6688601ecfbbfd48e07b6c29d8bcb10e9bfd24a0b8ca",
+    "scope": "Screener/scanner",
+    "reason": "The CSV receipt and development start belong to the screener. The 9 November commitment is a developer delivery call, not merely a delivery date.",
+    "replace": [
+      "job_scope",
+      "delivery_promised"
+    ],
+    "facts": [
+      {
+        "kind": "callback_fulfilled",
+        "detail": "Stock-list follow-up held",
+        "lines": [
+          1,
+          2
+        ]
+      },
+      {
+        "kind": "requirement",
+        "detail": "Rules / supplied list: List of stocks received as CSV",
+        "lines": [
+          1
+        ]
+      },
+      {
+        "kind": "callback_scheduled",
+        "detail": "Monday 9 ko afternoon Nikhil delivery ke liye call karega",
+        "lines": [
+          3,
+          4
+        ]
+      }
+    ]
+  }
+}

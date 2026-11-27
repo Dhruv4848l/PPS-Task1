@@ -1,0 +1,2 @@
+/out/lead_sheet.csv text eol=lf
+/out/handoff/*.md text eol=lf
